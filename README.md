@@ -1,6 +1,4 @@
 # 🌍 Open World Tile-Based Adventure
-markdown
-# 🌍 Open World Tile-Based Adventure
 
 A third-person, open-world, tile-based game built with Python featuring exploration, quests, and dynamic environments.
 ## 🎮 Features
